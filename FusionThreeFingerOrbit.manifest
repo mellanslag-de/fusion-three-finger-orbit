@@ -1,0 +1,13 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "addin",
+	"id": "6f0b3c52-5d0e-4b0c-9a55-3f1f0a7c2e11",
+	"author": "",
+	"description": {
+		"": "Orbit the view by moving three fingers on the trackpad, without holding Shift."
+	},
+	"version": "1.2.0",
+	"runOnStartup": true,
+	"supportedOS": "mac",
+	"editEnabled": true
+}
